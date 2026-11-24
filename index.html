@@ -2,6 +2,8 @@
 <html lang="en" class="dark scroll-smooth">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://www.googletagmanager.com https://www.google-analytics.com https://www.clarity.ms https://*.clarity.ms https://analytics.ahrefs.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https://www.google-analytics.com https://analytics.google.com https://*.google-analytics.com https://analytics.ahrefs.com https://*.clarity.ms https://cloudflareinsights.com https://*.cloudflareinsights.com https://api.indexnow.org; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests;" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Sakib Hosen — Network &amp; Systems Support Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1141,7 +1143,7 @@
     <!-- Particle Accelerator Name Canvas -->
     <canvas id="name-accelerator-canvas" class="pointer-events-none absolute inset-0 z-30 h-full w-full"></canvas>
 
-    <h1 class="sr-only">Sakib Hosen — Network &amp; Systems Support Engineer (MTCNA &amp; MTCRE)</h1>
+    <h1 class="sr-only">Sakib Hosen (MD Sakib Hosen) — Network &amp; Systems Support Engineer (MTCNA &amp; MTCRE)</h1>
     
     <!-- Idea B Mobile Lower-Third Glass Nameplate (< 640px only) -->
     <div id="about-mobile-glass-plate" class="sm:hidden pointer-events-none absolute inset-x-4 bottom-[9.5dvh] z-25 rounded-2xl border border-sky-400/25 bg-[#050c1d]/78 backdrop-blur-xl px-4 py-4 shadow-[0_18px_42px_rgba(2,6,23,0.88)]">
@@ -1461,11 +1463,26 @@
         <!-- Left Column: Direct Channels & Overseas Readiness -->
         <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
           <div>
-            <p class="font-mono-tech text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-sky-300 drop-shadow-[0_2px_10px_rgba(2,6,23,0.9)]">Direct Channels</p>
-            <h2 class="mt-2 font-serif-display text-3xl sm:text-4xl text-white">Connect with Md Sakib Hosen</h2>
-            <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Available for Network Support, IT Support &amp; Data Center roles locally and overseas (passport &amp; credentials ready).
-            </p>
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+              <figure class="shrink-0 w-44 sm:w-48 overflow-hidden rounded-2xl border border-sky-400/35 bg-slate-950/70 shadow-[0_12px_32px_rgba(2,6,23,0.75)]">
+                <img
+                  src="https://sakib-hosen-dev.github.io/assets/profile-sakib.jpg"
+                  alt="Sakib Hosen (MD Sakib Hosen / MH Sakib) — MTCNA &amp; MTCRE Network &amp; Systems Support Engineer in Dhaka"
+                  width="824"
+                  height="1024"
+                  loading="eager"
+                  fetchpriority="high"
+                  class="block w-full aspect-[4/5] object-cover object-top"
+                />
+              </figure>
+              <div>
+                <p class="font-mono-tech text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-sky-300 drop-shadow-[0_2px_10px_rgba(2,6,23,0.9)]">Direct Channels</p>
+                <h2 class="mt-2 font-serif-display text-3xl sm:text-4xl text-white">Connect with MD Sakib Hosen</h2>
+                <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                  Sakib Hosen (MD Sakib / MH Sakib) — available for Network Support, IT Support &amp; Data Center roles locally and overseas (passport &amp; credentials ready).
+                </p>
+              </div>
+            </div>
 
             <div class="mt-6 space-y-3">
               <div class="rounded-2xl border border-slate-800/90 bg-slate-950/55 p-3.5 flex items-center justify-between gap-2">
@@ -1868,7 +1885,7 @@ add name="PCQ-Upload-50M" kind=pcq pcq-rate=50M pcq-classifier=src-address \
 add chain=forward protocol=tcp tcp-flags=syn action=change-mss \
     new-mss=1440 passthrough=yes tcp-mss=1441-65535`,
         metrics: ["< 30 ms BFD Failover", "240+ PPPoE Sessions", "-18.5 dBm Optical SLA", "1480 MTU / 1440 MSS"],
-        photo: "https://eu-images.contentstack.com/v3/assets/blt8eb3cdfc1fce5194/blte3b5b70d47177694/68a73f906bf8f47c4b07bf3c/Data-Center-Cables.jpg?width=900&auto=webp&quality=82",
+        photo: "assets/case-mikrotik.jpg",
         topologySvg: `
           <svg viewBox="0 0 680 210" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect x="12" y="22" width="135" height="62" rx="12" fill="#081226" stroke="#38bdf8" stroke-width="1.5"/>
@@ -1943,7 +1960,7 @@ uci set firewall.@defaults[0].flow_offloading='1'
 uci set firewall.@defaults[0].flow_offloading_hw='1'
 uci commit firewall && /etc/init.d/firewall restart`,
         metrics: ["480K+ Rules OOM-Safe", "Quad DoH (5053–5056)", "HFO <-> SQM CAKE", "50 MB Free Overlay"],
-        photo: "https://dlcdnwebimgs.asus.com/files/media/8b15962c-5280-497f-abfd-b5f9b38ca402/img/bg-06.jpg",
+        photo: "assets/case-openwrt.jpg",
         topologySvg: `
           <svg viewBox="0 0 680 210" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect x="14" y="58" width="142" height="92" rx="14" fill="#081226" stroke="#38bdf8" stroke-width="1.5"/>
@@ -2015,7 +2032,7 @@ apk add vnstat2 luci-app-vnstat2 luci-app-statistics \
         collectd-mod-thermal collectd-mod-cpu collectd-mod-iwinfo
 /etc/init.d/vnstat enable && /etc/init.d/vnstat start`,
         metrics: ["LAN-Only :7681 & :9100", "vnStat2 + Collectd", "Yet Another LuCI App", "Argon v2.4.3 Dark UI"],
-        photo: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=900&q=82",
+        photo: "assets/case-telemetry.jpg",
         topologySvg: `
           <svg viewBox="0 0 680 210" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect x="14" y="54" width="150" height="100" rx="14" fill="#081226" stroke="#34d399" stroke-width="1.5"/>
