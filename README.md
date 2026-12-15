@@ -63,7 +63,6 @@ sakib-hosen-dev.github.io/
     ├── apple-touch-icon.png               # 180x180 iOS home screen icon
     ├── favicon.png                        # 192x192 circular cyan-ring portrait favicon
     ├── favicon.svg                        # Scalable SVG portrait favicon
-    ├── og-image.jpg                       # 1200x630 editorial split Open Graph card
     └── profile-sakib.jpg                  # Suited studio portrait
 ```
 
